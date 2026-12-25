@@ -1,0 +1,13 @@
+{
+  "name": "profile-panels",
+  "private": true,
+  "scripts": {
+    "test": "node --test",
+    "refresh": "node refresh.cjs"
+  },
+  "dependencies": {
+    "csv-parse": "7.0.3",
+    "gifenc": "1.0.3",
+    "pngjs": "7.0.0"
+  }
+}

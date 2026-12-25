@@ -1,0 +1,51 @@
+name: Refresh pixel art metrics
+on:
+  schedule:
+    - cron: '41 1,7,13,19 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'metrics/**'
+      - '.github/workflows/project-metrics.yml'
+
+concurrency: profile-metrics
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    if: github.repository == 'abdumutalipabay0/abdumutalipabay0' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+          package-manager-cache: false
+      - name: Install locked dependencies and test locally
+        working-directory: metrics
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm test
+      - name: Read public project data and render panels
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node metrics/refresh.cjs
+      - name: Publish changed panels and alt text
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add README.md readme-assets/{itwalks,soup,ayqyn}.{gif,png}
+          if git diff --cached --quiet; then
+            echo "All six counters are up to date." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh project numbers in the pixel art and alt text"
+          git -c credential.helper= -c 'credential.helper=!gh auth git-credential' push origin HEAD:main
