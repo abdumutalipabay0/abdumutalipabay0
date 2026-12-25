@@ -1,16 +1,20 @@
-<h1 align="center">нига</h1>
-
 <p align="center">
-  <img src="./readme-assets/snorlax-rain.jpg" width="480" alt="Snorlax and Pikachu sharing a rainy moment" />
+  <a href="https://abdumutalipabay0.github.io/itwalks/robots/cat/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./readme-assets/almaty.png"><img src="./readme-assets/almaty.gif" width="100%" alt="Abdumutalip · ML engineer in Almaty. Open the robot cat in 3D."></picture></a>
 </p>
 
 <p align="center">
-  <strong>17 · Almaty, Kazakhstan</strong><br />
-  <sub>Data Science &amp; AI student at KBTU</sub>
+  <strong>Data Science &amp; AI @ KBTU</strong> &nbsp;·&nbsp; <a href="https://abdumutalipabay0.github.io/itwalks/">Robots in 3D ↗</a>
 </p>
 
-- **Work** — ML engineer at a state-owned company
-- **Robotics** — building cool shit
+<p align="center">
+  <a href="https://github.com/abdumutalipabay0/itwalks"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./readme-assets/itwalks.png"><img src="./readme-assets/itwalks.gif" width="100%" alt="itwalks · 7 simulated robots, 72 servos, 700 simulation runs. Open the repository."></picture></a>
+</p>
 
+<p align="center">
+  <a href="https://github.com/MakazhanAlpamys/Soup/pulls?q=is%3Apr+is%3Amerged+author%3Aabdumutalipabay0"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./readme-assets/soup.png"><img src="./readme-assets/soup.gif" width="49%" alt="Soup · 28 merged pull requests on LLM training and tooling."></picture></a>&nbsp;<a href="https://github.com/abdumutalipabay0/Ayqyn"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./readme-assets/ayqyn.png"><img src="./readme-assets/ayqyn.gif" width="49%" alt="Ayqyn · Pollen and spore measurements in Almaty. 247 days, 48 taxa."></picture></a>
+</p>
 
-<p align="center"><sub>currently optimizing for fewer bugs and more naps :3</sub></p>
+<details>
+<summary>fewer bugs and more naps :3</summary>
+<p align="center"><img src="./readme-assets/snorlax-rain.jpg" width="420" alt="Snorlax and Pikachu sharing a rainy moment"></p>
+</details>
