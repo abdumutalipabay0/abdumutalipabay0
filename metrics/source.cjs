@@ -32,7 +32,7 @@ function gallery(read) {
     'Invalid gallery list',
   )
   // about.worlds counts successful walks. EXAM specifies the number attempted.
-  const config = read('skills/itwalks/scripts/itwalks.py')
+  const config = read('skills/itwalks/scripts/itwalks_core/rules.py')
   const trials = Number(config.match(/^EXAM\s*=\s*dict\(\s*worlds\s*=\s*(\d+)\s*,/m)?.[1])
   assert(Number.isSafeInteger(trials) && trials > 0, 'Missing itwalks exam size')
   let servos = 0

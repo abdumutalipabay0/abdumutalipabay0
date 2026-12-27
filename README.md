@@ -11,6 +11,12 @@
 </p>
 
 <p align="center">
+  <a href="https://mit-cdfg.github.io/Survey-AI-for-3D-modeling-Robotics/#sub-robot-design-and-simulation"><img src="./readme-assets/badge-survey.svg" height="22" alt="itwalks is case R171 in the survey of AI for 3D modeling and robotics by MIT CSAIL's Computational Design and Fabrication Group"></a>
+  <a href="https://glama.ai/mcp/servers/abdumutalipabay0/itwalks"><img src="https://glama.ai/mcp/servers/abdumutalipabay0/itwalks/badges/score.svg" height="22" alt="itwalks on Glama: tools rated A"></a>
+  <a href="https://github.com/sickn33/agentic-awesome-skills/tree/main/skills/itwalks"><img src="./readme-assets/badge-skills.svg" height="22" alt="itwalks is listed in Agentic Awesome Skills"></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/MakazhanAlpamys/Soup/pulls?q=is%3Apr+is%3Amerged+author%3Aabdumutalipabay0"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./readme-assets/soup.png"><img src="./readme-assets/soup.gif" width="49%" alt="Soup · 28 merged pull requests on LLM training and tooling."></picture></a>&nbsp;<a href="https://github.com/abdumutalipabay0/Ayqyn"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./readme-assets/ayqyn.png"><img src="./readme-assets/ayqyn.gif" width="49%" alt="Ayqyn · Pollen and spore measurements in Almaty. 247 days, 48 taxa."></picture></a>
 </p>
 

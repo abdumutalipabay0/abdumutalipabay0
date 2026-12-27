@@ -9,7 +9,7 @@ const { refresh, updateAlt } = require('./refresh.cjs')
 test('counts trials even when a robot falls and excludes unlisted robots', () => {
   const data = {
     'gallery/order.txt': 'cat\ndog\n',
-    'skills/itwalks/scripts/itwalks.py': 'EXAM = dict(worlds=120, seconds=10.0)',
+    'skills/itwalks/scripts/itwalks_core/rules.py': 'EXAM = dict(worlds=120, seconds=10.0)',
     'gallery/cat/about.json': '{"servos":"8 MG90S","worlds":120}',
     'gallery/dog/about.json': '{"servos":"12 MG90S","worlds":99}',
     'gallery/other/about.json': '{"servos":"1 SG90","worlds":55}',
