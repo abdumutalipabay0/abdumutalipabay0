@@ -109,7 +109,6 @@ function type(str,x,y,s,col,font,spacing){
 for(let [x,y,col] of [[30,25,'20193d'],[28,23,'20193d'],[28,21,'e28385'],[28,19,white]])type('Abdumutalip',x,y,5,col,glyph,4)
 for(let [x,y] of [[30,66],[31,65],[31,66],[30,64],[29,65],[29,66],[30,67]])type('ML ENGINEER   /   ALMATY, KZ',x,y,1,'542955',mono,2)
 type('ML ENGINEER   /   ALMATY, KZ',30,65,1,'fff1ce',mono,2)
-fs.writeFileSync('bg.bin',img)
 const bg=img.slice()
 function save(tag,im){const p=new PNG({width:W*2,height:H*2});for(let y=0;y<H*2;y++)for(let x=0;x<W*2;x++){let rgb=pal[im[(y>>1)*W+(x>>1)]],o=(y*W*2+x)*4;p.data[o]=rgb[0];p.data[o+1]=rgb[1];p.data[o+2]=rgb[2];p.data[o+3]=255}
 fs.writeFileSync(tag+'.png',PNG.sync.write(p,{colorType:2}))}
