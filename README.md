@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://abdumutalipabay0.github.io/itwalks/robots/cat/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./readme-assets/almaty.png"><img src="./readme-assets/almaty.gif" width="100%" alt="Abdumutalip · ML engineer in Almaty. Open the robot cat in 3D."></picture></a>
+  <a href="https://abdumutalipabay0.github.io/itwalks/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./readme-assets/almaty.png"><img src="./readme-assets/almaty.gif" width="100%" alt="Abdumutalip · ML engineer in Almaty. A corgi puppy robot trots past the city at sunset. Open the robot dog in 3D."></picture></a>
 </p>
 
 <p align="center">

@@ -12,4 +12,4 @@ npm test
 npm run refresh
 ```
 
-The renderer changes the three project GIFs, the static PNGs for reduced motion, and the corresponding image descriptions. The skyline is independent.
+The renderer changes the three project GIFs, the static PNGs for reduced motion, and the corresponding image descriptions. The skyline with the puppy does not change by itself: `node skyline.cjs` draws it.
